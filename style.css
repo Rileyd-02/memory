@@ -1,0 +1,140 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  
+  body {
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(180deg, #fde2e4, #fad2e1);
+    color: #333;
+  }
+  
+  /* LOCK SCREEN */
+  .lock-screen {
+    position: fixed;
+    inset: 0;
+    background: #111;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 10;
+  }
+  
+  .lock-box {
+    background: #fff;
+    padding: 30px;
+    border-radius: 16px;
+    text-align: center;
+    width: 90%;
+    max-width: 320px;
+  }
+  
+  .lock-box input {
+    width: 100%;
+    padding: 10px;
+    margin: 15px 0;
+  }
+  
+  .lock-box button {
+    padding: 10px 20px;
+    border: none;
+    background: #ff8fab;
+    color: white;
+    border-radius: 10px;
+    cursor: pointer;
+  }
+  
+  #error {
+    display: none;
+    color: red;
+    font-size: 0.8rem;
+  }
+  
+  /* CONTENT */
+  .hidden {
+    display: none;
+  }
+  
+  .intro {
+    padding: 60px 20px;
+    max-width: 800px;
+    margin: auto;
+    animation: fadeIn 1.5s ease;
+  }
+  
+  .intro h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 2.2rem;
+    margin-bottom: 20px;
+  }
+  
+  .intro p {
+    line-height: 1.7;
+    font-size: 1rem;
+  }
+  
+  .signature {
+    display: block;
+    margin-top: 30px;
+    font-weight: bold;
+  }
+  
+  /* MEMORY FOLDERS */
+  .memories {
+    padding: 40px 20px 80px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 25px;
+    max-width: 900px;
+    margin: auto;
+  }
+  
+  .memory a {
+    text-decoration: none;
+    color: inherit;
+  }
+  
+  .memory {
+    background: rgba(255,255,255,0.7);
+    padding: 25px;
+    border-radius: 18px;
+    text-align: center;
+    transition: transform 0.3s ease;
+    animation: slideUp 1s ease;
+  }
+  
+  .memory:hover {
+    transform: translateY(-8px);
+  }
+  
+  .folder {
+    font-size: 3rem;
+    margin-bottom: 10px;
+    transition: transform 0.3s ease;
+  }
+  
+  .memory:hover .folder {
+    transform: scale(1.2);
+  }
+  
+  .memory h3 {
+    margin-bottom: 8px;
+  }
+  
+  .memory p {
+    font-size: 0.85rem;
+    color: #555;
+  }
+  
+  /* ANIMATIONS */
+  @keyframes fadeIn {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+  
+  @keyframes slideUp {
+    from { opacity: 0; transform: translateY(30px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+  
